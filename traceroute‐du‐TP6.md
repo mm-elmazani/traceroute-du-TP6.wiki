@@ -99,12 +99,10 @@ Exemples d'erreurs gérées :
 ## **5. Utilisation d'une IA Générative**
 
 L'IA a été utilisée pour :
-- **Générer les bases du script** : Conception des fonctionnalités et gestion des options.
+- **Explication du module subprocess** : Explication des fonctionnalités et de l'utilisation du module.
 - **Adapter le script** : Intégration de la compatibilité Windows/Linux.
-- **Documenter le projet** : Proposer une structure claire pour le rapport.
-
 ---
-
+ 
 ## **6. Conclusion**
 
 Le projet a permis de démontrer les compétences en scripting Python :

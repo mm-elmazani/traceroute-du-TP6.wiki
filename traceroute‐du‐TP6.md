@@ -113,3 +113,5 @@ Le projet a permis de démontrer les compétences en scripting Python :
 - Suivi des bonnes pratiques (validation des entrées, gestion des exceptions).
 
 Le script est fonctionnel, documenté et extensible pour d'autres fonctionnalités si nécessaire.
+
+## [Vidéo de démo du script](https://youtu.be/SxluCpGqb7I)

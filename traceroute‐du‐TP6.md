@@ -6,7 +6,7 @@
 ## **1. Contexte et Objectif**
 
 ### Contexte  
-Ce projet a été réalisé dans le cadre du cours **DEV2-PY1** pour valider les compétences en scripting Python. Le but était de concevoir un script interactif en ligne de commande permettant d'effectuer un **traceroute** automatisé.
+Ce projet a été réalisé dans le cadre du cours **DEV2** pour valider les compétences en scripting Python. Le but était de concevoir un script interactif en ligne de commande permettant d'effectuer un **traceroute** automatisé.
 
 ### Objectif  
 Le script permet de réaliser un **traceroute** vers une cible donnée (URL ou adresse IP) et propose les fonctionnalités suivantes :
